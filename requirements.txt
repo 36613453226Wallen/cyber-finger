@@ -1,0 +1,4 @@
+# 电脑连点器 · cyber-finger 桌面版 依赖
+# 图形界面使用 Python 自带的 tkinter（Windows/macOS 官方安装包已内置；
+# 部分 Linux 需要额外安装 python3-tk）。
+pynput>=1.7,<2.0
